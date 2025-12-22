@@ -14,7 +14,7 @@ function App() {
         <HeroSection />
         <AboutSection />
         <ProjectsSection />
-        <YouTubeSection />
+        {/* <YouTubeSection /> */}
         <ContactSection />
       </Layout>
     </ThemeProvider>
